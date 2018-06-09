@@ -10,13 +10,25 @@
 
 ### Security middleware
 
+檢查 HTTP Request 的 Header，過濾和防止一些不安全的請求。
+
 ### Raven middleware
+
+> 只有 production 時才使用
+
+用於將錯誤訊息傳送到 sentry.io。
 
 ### CORS middleware
 
+預設接受所有 CORS 的請求。
+
 ### Card Reader
 
+當網址為 `/cardreader` 時，會轉到 cardreader 頁面。
+
 ### Subscriptions
+
+利用 `/websocket` 與用戶的瀏覧器連線，檢測用戶的上線／離線狀態。
 
 ## 處理未預期的錯誤
 
