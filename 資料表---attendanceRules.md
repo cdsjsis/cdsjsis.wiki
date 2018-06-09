@@ -1,5 +1,3 @@
-# 資料表 - attendanceRules
-
 ## 欄位
 
 - id: Document ID
