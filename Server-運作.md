@@ -3,10 +3,10 @@
 所有 HTTP Request 會經過以下幾個主要的 Middleware
 
 1. [Security middleware](#security-middleware)
-2. Raven middleware (只有 production 時才經過)
-3. CORS middleware
-4. Card Reader (當網址為 `/cardreader` 會轉到 cardreader 頁面)
-6. Subscriptions (當網址為 `/websocket` 時經過)
+2. [Raven middleware](#raven-middleware) (只有 production 時才經過)
+3. [CORS middleware](#cors-middleware)
+4. [Card Reader](#card-reader) (當網址為 `/cardreader` 會轉到 cardreader 頁面)
+6. [Subscriptions](#subscriptions) (當網址為 `/websocket` 時經過)
 
 ### Security middleware
 
