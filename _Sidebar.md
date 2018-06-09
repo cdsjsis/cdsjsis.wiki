@@ -1,0 +1,5 @@
+- 開發相關
+  
+  - 資料庫
+
+    - [資料表 attendanceRules](https://github.com/cdsjsis/docs/wiki/%E8%B3%87%E6%96%99%E8%A1%A8---attendanceRules)
