@@ -6,7 +6,9 @@
 2. [Raven middleware](#raven-middleware) (只有 production 時才經過)
 3. [CORS middleware](#cors-middleware)
 4. [Card Reader](#card-reader) (當網址為 `/cardreader` 會轉到 cardreader 頁面)
-6. [Subscriptions](#subscriptions) (當網址為 `/websocket` 時經過)
+5. [API Server](#api-server)
+6. [Pages](#pages)
+7. [Subscriptions](#subscriptions) (當網址為 `/websocket` 時經過)
 
 ### Security middleware
 
@@ -25,6 +27,14 @@
 ### Card Reader
 
 當網址為 `/cardreader` 時，會轉到 cardreader 頁面。
+
+### API Server
+
+處理 API 請求。
+
+### Pages
+
+處理系統各個網頁的請求。
 
 ### Subscriptions
 
