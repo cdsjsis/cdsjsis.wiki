@@ -19,7 +19,7 @@
   - `graduated`: (學生用戶專用) 學生用戶已畢業
   - `leave`: (學生用戶專用) 學生用戶已離校
   - `suspended`: (學生用戶專用) 學生用戶停學中
-  - discontinued: (學生用戶專用) 學生用戶已退學
+  - `discontinued`: (學生用戶專用) 學生用戶已退學
 - `activeAt`: 啟用用戶時間
 - `disabledAt`: 停用用戶時間
 - `deletedAt`: 刪除用戶時間
