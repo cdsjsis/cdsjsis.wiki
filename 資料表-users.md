@@ -1,0 +1,34 @@
+## 欄位
+
+- `id`: Document ID
+- `createdAt`: Document 創建時間
+- `modifiedAt`: Document 修改時間
+- `name`: 用戶顯示名稱
+- `username`: 用戶 username
+- `email`: 用戶 email，在這裡為學校 gmail，作登入用
+- `groups`: 用戶所屬群組，如 `["students"]` 或 `["teachers"]`
+- `cardNo`: 用戶拍卡卡號
+- `loginDisabled`: 限制該用戶登入功能
+- `profilePhoto`: 用戶頭像
+- `isAdmin`: 用戶是否 Admin
+- `lastSeen`: 記錄用戶最後瀏覧系統的時間
+- `status`: 用戶狀態，如下
+  - `active`: 用戶啟用中
+  - `disabled`: 用戶停用中
+  - `deleted`: 用戶已刪除
+  - `graduated`: (學生用戶專用) 學生用戶已畢業
+  - `leave`: (學生用戶專用) 學生用戶已離校
+  - `suspended`: (學生用戶專用) 學生用戶停學中
+  - discontinued: (學生用戶專用) 學生用戶已退學
+- `activeAt`: 啟用用戶時間
+- `disabledAt`: 停用用戶時間
+- `deletedAt`: 刪除用戶時間
+- `graduatedAt`: (學生用戶專用) 學生畢業時間
+- `leaveAt`: (學生用戶專用) 學生離校時間
+- `suspendedAt`: (學生用戶專用) 學生停學時間
+- `discontinuedAt`: (學生用戶專用) 學生退學時間
+- `sex`: (學生用戶專用) 用戶性別
+- `idNo`: (學生用戶專用) 用戶身份證號碼
+- `dsejNo`: (學生用戶專用) 用戶學生證號碼
+- `englishName`: (學生用戶專用) 用戶身份證英文姓名
+- `studentNo`: (學生用戶專用) 用戶學校學生證號碼
